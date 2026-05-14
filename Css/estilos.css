@@ -1,0 +1,51 @@
+#CajaEnvioGratis {
+   
+    display: flex;
+    /* Activa el modo flex */
+    flex-direction: column;
+    /* Alinea los elementos en vertical (imagen arriba, texto abajo) */
+    justify-content: center;
+    /* Centra el contenido verticalmente */
+    align-items: center;
+    /* Centra el contenido horizontalmente */
+    min-height: 30px;
+    /* Ajusta la altura*/
+    padding: 10px;
+
+}
+
+.textoEnvioGratis h4 {
+    color: #EDECE3;
+    font-size: 24px;
+
+}
+
+#CajaMenu {
+    background-color: #d6ccc8;
+    padding: 7px;
+    box-shadow: 5px 5px 5px 5px rgb(104, 103, 103);
+    
+}
+    
+#CajaMenu a {
+    display: inline-block;
+    list-style: none;
+    padding:10px; justify-content: center;
+    text-decoration: none;
+    color: black;
+}
+
+#FondoInicio {
+    
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#Tabla{
+
+    border: 2px solid #ccc;
+    width: 100%;
+    height: auto;
+}
